@@ -1,0 +1,1 @@
+Docker image builds a lightweight environment for the demo (uses only open-source Python packages).

@@ -1,0 +1,13 @@
+README.md — overview, quickstart & notices
+docs/ — architecture, dataset, limitations, runbook
+examples/rtl/ — synthetic RTL & testbenches
+atpg/ — pattern generator and toggle measurement scaffolding
+fault_injection/ — synthetic faults & injection scripts
+ml/ — feature engineering, pruner & diagnoser training/inference
+bench/ — experiment runner & results
+integration/ — vendor flow adapter templates (TCL skeleton)
+sim/ — Verilator harness & parsers
+tools/ — run_demo.sh & visualization
+tests/ — unit & integration tests
+ci/ — GitHub Actions skeleton
+docker/ — container artifacts
